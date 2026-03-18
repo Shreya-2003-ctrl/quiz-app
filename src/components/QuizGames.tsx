@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Question, DIFFICULTIES, Difficulty } from "@/lib";
+import { Question, DIFFICULTIES, Difficulty } from "@/lib/questions";
 import { Check, X } from "lucide-react";
 
 interface Props {

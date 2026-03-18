@@ -1,6 +1,5 @@
 import "./globals.css";
 import { ReactNode } from "react";
-import { ClerkProvider } from "@clerk/nextjs";
 import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
 import { Toaster } from "sonner";
@@ -17,7 +16,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" className={cn("font-sans", geist.variable)}>
       <body className="flex flex-col min-h-screen bg-linear-to-br from-indigo-100 via-white to-purple-100 text-foreground antialiased">
         <Toaster position="top-center" richColors />
-        <ClerkProvider>
+      
 
           {/* 🧭 Navbar */}
           <header className="w-full border-b bg-blue-300 backdrop-blur sticky top-0 z-50">
@@ -37,7 +36,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             Built with ❤️ by Shreya
           </footer>
 
-        </ClerkProvider>
 
       </body>
     </html>
